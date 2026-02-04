@@ -1,0 +1,111 @@
+/* style.css */
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #198754);
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  animation: fadeInDown 1s ease;
+}
+.hero p.lead {
+  font-size: 1.2rem;
+  max-width: 700px; /* wider for large screens */
+  margin: 0 auto 30px; /* horizontally centered */
+  animation: fadeInUp 1s ease;
+}
+.hero .btn {
+  padding: 15px 40px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+.hero .btn:hover {
+  transform: scale(1.05);
+}
+
+/* Card Hover Effect */
+.card {
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* CTA Section */
+.cta {
+  transition: all 0.3s ease;
+}
+.cta:hover {
+  transform: scale(1.02);
+}
+
+/* Modal Login Form */
+.modal-content {
+  border-radius: 20px;
+}
+.modal-header {
+  border-bottom: none;
+}
+.modal-body .form-control:focus {
+  border-color: #198754;
+  box-shadow: 0 0 8px rgba(25,135,84,0.3);
+}
+.modal-body .btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 50px;
+  transition: all 0.2s ease;
+}
+.modal-body .btn-primary:hover {
+  background-color: #0b5ed7;
+}
+.modal-body .btn-primary:active {
+  transform: scale(0.95);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.modal-body p.text-center a {
+  color: #198754;
+  font-weight: 600;
+}
+.modal-body p.text-center a:hover {
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer */
+footer p {
+  margin: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p.lead {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+}
